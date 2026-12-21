@@ -1504,6 +1504,10 @@ quiet = true
 if_missing = "error"
 env = "exec"
 
+[profiles.prod]
+
+[profiles.test]
+
 [providers]
 keychain = { type = "keychain", service = "apigen" }
 pass = { type = "password-store", prefix = "apigen/" }
