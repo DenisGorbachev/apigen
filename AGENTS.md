@@ -1612,7 +1612,7 @@ thiserror = "2.0.21"
 tokio = { version = "1.49.0", features = ["macros", "fs", "net", "rt", "rt-multi-thread"] }
 futures = "0.3.32"
 serde = { version = "1.0.228", features = ["derive"] }
-quick-xml = { version = "0.39", features = ["serialize"] }
+quick-xml = { version = "0.42.0", features = ["serialize"] }
 syn = { version = "2.0.117", features = ["parsing", "printing", "full"] }
 ```
 
